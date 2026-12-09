@@ -1,6 +1,60 @@
 @import "tailwindcss";
 
 @theme {
-  --font-arial: "Arial", sans-serif;
-  --font-times: "Times New Roman", serif;
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-display: "Saira Semi Condensed", "Noto Sans TC", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --brand-magenta: #c72f86;
+  --brand-emerald: #2a8068;
+  --brand-emerald-soft: #a7f3d0;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: radial-gradient(circle at top, #1b3140 0%, #0d1924 72%);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.card-shell {
+  isolation: isolate;
+}
+
+.link-card {
+  background-color: rgba(18, 30, 44, 0.46);
+  background-clip: padding-box;
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.link-card:hover,
+.link-card:focus-visible {
+  background-color: rgba(24, 42, 60, 0.66);
+  border-color: var(--card-accent, rgba(255, 255, 255, 0.5));
+}
+
+.link-card-featured {
+  background: linear-gradient(
+    135deg,
+    rgba(46, 38, 84, 0.56) 0%,
+    rgba(110, 32, 78, 0.52) 100%
+  );
+  background-clip: padding-box;
+  border-color: rgba(245, 179, 216, 0.55);
+}
+
+.link-card-featured:hover,
+.link-card-featured:focus-visible {
+  background: linear-gradient(
+    135deg,
+    rgba(58, 48, 104, 0.72) 0%,
+    rgba(136, 38, 96, 0.68) 100%
+  );
+  border-color: rgba(255, 205, 232, 0.82);
 }
