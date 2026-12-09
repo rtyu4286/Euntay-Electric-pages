@@ -3,6 +3,9 @@ name: Redirect GitHub Pages to links.euntayelectric.com
 on:
   push:
     branches: ['main']
+    paths:
+      - '.github/pages-redirect/**'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
 permissions:
